@@ -1,6 +1,7 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 # Here
+## 👉 [Check out the live demo: erinirex.github.io/here](https://erinirex.github.io/here/)
 
 <!-- metrics:start -->
 [![Website views](https://erinxia.goatcounter.com/counter/%2Fhere.svg)](https://erinxia.goatcounter.com/)
