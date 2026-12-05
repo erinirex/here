@@ -6,8 +6,6 @@
 [![网站访问量](https://erinxia.goatcounter.com/counter/%2Fhere.svg)](https://erinxia.goatcounter.com/)
 [![按钮和链接点击量](https://erinxia.goatcounter.com/counter/click.svg)](https://erinxia.goatcounter.com/)
 
-基础汇总统计。图片最多缓存 4 小时，GitHub 可能另有延迟；访客估算见统计后台。
-
 [统计配置说明](analytics/README.md)
 <!-- metrics:end -->
 
