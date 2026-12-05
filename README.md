@@ -8,7 +8,6 @@
 [![Website views](https://erinxia.goatcounter.com/counter/%2Fhere.svg)](https://erinxia.goatcounter.com/)
 [![Button and link clicks](https://erinxia.goatcounter.com/counter/click.svg)](https://erinxia.goatcounter.com/)
 
-[Statistics setup](analytics/README.md)
 <!-- metrics:end -->
 
 **You don’t have to wait.**
