@@ -7,8 +7,6 @@
 [![Website views](https://erinxia.goatcounter.com/counter/%2Fhere.svg)](https://erinxia.goatcounter.com/)
 [![Button and link clicks](https://erinxia.goatcounter.com/counter/click.svg)](https://erinxia.goatcounter.com/)
 
-Basic aggregate statistics. Counter images may lag up to four hours, plus GitHub caching; visitor estimates are available in the dashboard.
-
 [Statistics setup](analytics/README.md)
 <!-- metrics:end -->
 
